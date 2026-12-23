@@ -4,7 +4,7 @@ Design or redesign game UI that matches your game's art and reflects your taste.
 
 Subframe gives you screens to review and React code styled with Tailwind. You can save generated icons and art as images and use the code directly in a web game.
 
-Use `build-in-roblox` to rebuild a Subframe design in Roblox Studio. Claude changes your Roblox place only after you approve the design and confirm which place to use. You'll need Claude Code or Claude Desktop on your computer.
+Use `build-in-roblox` to rebuild an approved design in Roblox Studio. You'll need Roblox Studio on Windows or Mac and Claude Code or Claude Desktop on the same computer. Turn on Studio's own connection to Claude. This plugin doesn't include that connection. Claude can then read and change the place you confirm.
 
 ## Try asking
 
@@ -20,13 +20,17 @@ Use `build-in-roblox` to rebuild a Subframe design in Roblox Studio. Claude chan
 | **game-ui-design** | Design or redesign game menus with matching buttons, panels and icons. |
 | **game-hud** | Design or redesign the HUD players see while they play. |
 | **game-shop-and-inventory** | Design or redesign an in-game shop, inventory or item reveal. |
-| **build-in-roblox** | Rebuild an approved Subframe screen as native UI in Roblox Studio. |
+| **build-in-roblox** | Rebuild an approved screen as native UI in Roblox Studio. |
 
 You see the design first. For a web game, Claude changes your code only with your approval. There's no export to Unity, Unreal or Godot. For those engines, you rebuild the screens yourself. The plugin contains no scripts.
 
 ## Install
 
-Add it from the plugin directory in Claude, or run `/plugin install game-ui-design --marketplace betterdesignsai/betterdesigns` in Claude Code.
+Add it from the plugin directory in Claude, or in Claude Code:
+
+```
+/plugin install game-ui-design --marketplace betterdesignsai/betterdesigns
+```
 
 ## How it uses Subframe
 
@@ -38,7 +42,7 @@ Connecting is optional. If you say no, Claude makes a simple mockup as a web pag
 
 The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, what Claude shares through the connector goes to Subframe, such as your request, page content and images. See Subframe's [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
 
-When you use the plugin for Roblox, Claude uploads images to your Roblox account.
+Claude asks before uploading images to Roblox. The images belong to the game's owner and Claude can't delete them.
 
 ## Help
 

@@ -2,7 +2,7 @@
   "name": "game-ui-design",
   "displayName": "Game UI Design",
   "version": "1.0.0",
-  "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. On your computer, Claude can rebuild an approved design in Roblox Studio. Web games can use the React and Tailwind code directly. There's no export to Unity, Unreal or Godot, so you rebuild the screens yourself. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand.",
+  "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. To rebuild an approved design in Roblox, you'll need Roblox Studio on your computer. Web games can use the React and Tailwind code directly. There's no export to Unity, Unreal or Godot, so you rebuild the screens yourself. The optional Subframe connector lets you compare screens on a design canvas and edit them by hand.",
   "author": {
     "name": "Better Designs",
     "url": "https://github.com/betterdesignsai"
@@ -11,7 +11,7 @@
   "repository": "https://github.com/betterdesignsai/betterdesigns",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/game-ui-design",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-game-ui-design/plugins/game-ui-design",
   "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
   "privacyPolicyUrl": "https://policies.subframe.com/privacy",
   "termsOfServiceUrl": "https://policies.subframe.com/tos",
