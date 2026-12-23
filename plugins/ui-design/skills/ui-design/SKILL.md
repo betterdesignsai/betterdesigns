@@ -14,6 +14,7 @@ Find out what the screen is for and where it has to fit. Then design it in Subfr
 - **What goes in it:** real labels and real data, including the longest values and the missing ones.
 - **What matters most:** list everything that has to appear, in order. If two things tie for first, ask the person which wins.
 - **Other moments:** empty, loading, error and long-text versions.
+- **Language:** if the product isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 Ask only what you can't find out, and at most two things at once.
 

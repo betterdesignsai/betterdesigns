@@ -15,6 +15,7 @@ Work out what you can from the conversation, files and links first. Ask only for
 - **List what's there:** every number, chart, filter, column and action. Nothing on this list may silently disappear.
 - **Sort the list:** needs a response today, checked often, looked up now and then, and nobody knows why it's there. Ask about the last group.
 - **Ask what isn't working,** in their words, and what must stay where people know it.
+- **Match the language.** If the dashboard isn't in English or reads right to left, design in that language and direction with real text, local number formats and real chart labels from the start.
 
 ## 2. Write the design prompt
 

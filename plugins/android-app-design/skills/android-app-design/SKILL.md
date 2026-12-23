@@ -16,6 +16,7 @@ Work out what you can from the conversation, files and links first. Ask only for
 - **The screens:** one line each, with the one job it has. For where things should live, use the `android-navigation` skill.
 - **The brand:** what it must match. Ask whether the app should take on the person's wallpaper colors or keep its own.
 - **Other moments:** empty, loading, offline and error versions, in light and dark.
+- **Language:** if the app isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 Say in the request that these are Android screens, so they aren't designed like iPhone ones.
 
