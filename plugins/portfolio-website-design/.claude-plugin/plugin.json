@@ -11,7 +11,7 @@
   "repository": "https://github.com/betterdesignsai/betterdesigns",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/portfolio-website-design",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-new-plugins/plugins/portfolio-website-design",
   "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
   "privacyPolicyUrl": "https://policies.subframe.com/privacy",
   "termsOfServiceUrl": "https://policies.subframe.com/tos",
