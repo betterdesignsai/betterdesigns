@@ -1,6 +1,6 @@
 {
-  "name": "ui-design",
-  "displayName": "UI Design",
+  "name": "better-ui-design",
+  "displayName": "Better UI Design",
   "version": "1.0.0",
   "description": "Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern, consistent and true to your taste by fixing layout, spacing, typography, color and visual hierarchy. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS. Optional: the Subframe connector, a visual design tool and free Figma alternative, to edit the UI by hand on a design canvas.",
   "author": {
@@ -11,7 +11,7 @@
   "repository": "https://github.com/betterdesignsai/betterdesigns",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/ui-design",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/better-ui-design",
   "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
   "privacyPolicyUrl": "https://policies.subframe.com/privacy",
   "termsOfServiceUrl": "https://policies.subframe.com/tos",

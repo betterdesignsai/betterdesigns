@@ -1,4 +1,4 @@
-# UI Design
+# Better UI Design
 
 Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern, consistent and true to your taste by fixing layout, spacing, typography, color and visual hierarchy. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS.
 
@@ -23,7 +23,7 @@ You see a new design before it goes into your app. When you ask for a clean-up, 
 Add it from the plugin directory in Claude, or in Claude Code:
 
 ```
-/plugin install ui-design --marketplace betterdesignsai/betterdesigns
+/plugin install better-ui-design --marketplace betterdesignsai/betterdesigns
 ```
 
 ## How it uses Subframe
