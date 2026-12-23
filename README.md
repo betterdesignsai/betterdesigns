@@ -8,7 +8,7 @@ The goal is one place for the best design skills and plugins, from all over the 
 | --- | --- | --- |
 | [Product Design](plugins/product-design) | Design a new app or feature before you build it | product-design, user-flow, design-decisions, product-review |
 | [SaaS Dashboard Design](plugins/saas-dashboard-design) | Design, redesign or review a SaaS dashboard or web app | saas-dashboard-design, dashboard-metrics, dashboard-redesign, saas-dashboard-review |
-| [Mobile App Design](plugins/mobile-app-design) | Design, redesign or review iPhone and Android app screens | mobile-app-design, mobile-flow, mobile-review |
+| [Mobile UI Design](plugins/mobile-ui-design) | Design, redesign or review iPhone and Android app screens | mobile-app-design, mobile-flow, mobile-review |
 | [Android App Design](plugins/android-app-design) | Design, redesign or review an Android app | android-app-design, android-navigation, android-app-redesign, android-app-review |
 | [UI Design](plugins/ui-design) | Improve the UI of any app or website, or design a new screen | ui-design, ui-polish, ui-review |
 | [Internal Tool Design](plugins/internal-tool-design) | Design, redesign or review admin panels and back-office tools | internal-tool-design, admin-panel, dashboard-layout, internal-tool-review |

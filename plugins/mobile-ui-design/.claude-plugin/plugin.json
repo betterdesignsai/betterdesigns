@@ -1,6 +1,6 @@
 {
-  "name": "mobile-app-design",
-  "displayName": "Mobile App Design",
+  "name": "mobile-ui-design",
+  "displayName": "Mobile UI Design",
   "version": "1.0.0",
   "description": "Design or redesign mobile app screens for iPhone and Android that look polished and professional and reflect your taste, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin. Optional: the Subframe connector, a free Figma alternative, to view the whole flow on a design canvas and edit it by hand.",
   "author": {
@@ -11,7 +11,7 @@
   "repository": "https://github.com/betterdesignsai/betterdesigns",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/mobile-app-design",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/main/plugins/mobile-ui-design",
   "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
   "privacyPolicyUrl": "https://policies.subframe.com/privacy",
   "termsOfServiceUrl": "https://policies.subframe.com/tos",
