@@ -18,6 +18,7 @@ From the code, data and conversation, work out:
 - **Real data:** the actual fields and a sample of rows, including the longest name, the largest number and the empty columns. Never invent metrics or perfect round numbers.
 - **Other moments:** the first day with no data, a slow load, something that failed, and a filter that returns nothing.
 - **What it must match:** the app's existing screens, colors and components, if there are any.
+- **Language:** if the dashboard isn't in English or reads right to left, design in that language and direction with real text, local number formats and real chart labels from the start.
 
 ## 2. Write the design prompt
 

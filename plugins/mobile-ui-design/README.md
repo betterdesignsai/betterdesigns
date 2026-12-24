@@ -1,4 +1,4 @@
-# Mobile App Design
+# Mobile UI Design
 
 Design or redesign mobile app screens for iPhone and Android that look polished and professional and reflect your taste, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin.
 
@@ -23,7 +23,7 @@ You see the design first. Your app or website changes only after you say yes. Th
 Add it from the plugin directory in Claude, or in Claude Code:
 
 ```
-/plugin install mobile-app-design --marketplace betterdesignsai/betterdesigns
+/plugin install mobile-ui-design --marketplace betterdesignsai/betterdesigns
 ```
 
 ## How it uses Subframe

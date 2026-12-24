@@ -1,0 +1,29 @@
+{
+  "name": "portfolio-website-design",
+  "displayName": "Portfolio Website Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a personal portfolio website that reflects your taste. See your own projects in different layouts before you pick one. Turn your resume into a one-page site, walk a recruiter through a project or let someone browse your photos and ask about a shoot. Optional: the Subframe connector to compare layouts side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-new-plugins/plugins/portfolio-website-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "developer-portfolio",
+    "design-portfolio",
+    "photography",
+    "resume",
+    "case-study",
+    "gallery",
+    "taste"
+  ]
+}

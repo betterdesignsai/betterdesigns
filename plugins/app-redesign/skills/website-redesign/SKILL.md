@@ -15,6 +15,7 @@ Work out what you can from the conversation, files and links first. Ask only for
 - **Find what brings people in,** from traffic data if there is any. If not, treat every existing page as one to keep.
 - **Ask who the site must impress,** what isn't working, and what must stay.
 - **Use their real words and pictures.** Never invent customers, numbers, quotes or awards. Leave a marked gap instead.
+- **Match the language.** If the site isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 Start with the homepage, then do one page of each type.
 

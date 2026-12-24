@@ -13,8 +13,9 @@ Work out what you can from the conversation, files and links first. Ask only for
 
 - **The brief:** what the business does, who should call or buy, what makes it different locally, which pages are needed, and who approves the work. Use the `client-brief` skill if there isn't one.
 - **The direction:** use the `homepage-directions` skill to help the client choose. Get that choice in writing before going on.
-- **The pages:** list them and group them by type, such as service, about, gallery and contact. Design one of each.
-- **Real content:** the client's own words and photos. Where something is missing, mark it "Client to supply: ..." in the design, and keep a list. Don't write fake reviews, awards, staff or statistics, even as filler.
+- **The pages:** list pages by type, such as service, about, gallery and contact. Design one of each.
+- **Real content:** the client's own words and photos. Mark gaps "Client to supply: ..." in the design and list them. Don't write fake reviews, awards, staff or statistics, even as filler.
+- **Language:** if the site isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 ## 2. Write the design prompt
 

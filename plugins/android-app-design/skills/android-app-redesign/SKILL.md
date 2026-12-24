@@ -15,6 +15,7 @@ Work out what you can from the conversation, files and links first. Ask only for
 - **List every screen and action,** so you can prove later that nothing went missing.
 - **Note how it's built:** the toolkit, theme files and shared components, and whether it mixes old views with Compose.
 - **Ask what isn't working** and what must stay: colors, logo, a layout regular users know by heart.
+- **Match the language.** If the app isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 Say in the request that these are Android screens.
 

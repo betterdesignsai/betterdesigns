@@ -9,7 +9,9 @@ Answer one question first: can the person who uses this tell what needs doing wi
 
 ## 1. Look at the real thing
 
-Use the running screen or a screenshot with realistic data. Find out who it's for and what they do with it. If nobody can say, report that as the first finding. Don't change anything during a review.
+Review only. Don't edit anything. On a live site or app, stop before changing real data unless the person provides a test account or sandbox. This includes submitting forms, signing up, paying, sending messages, saving, cancelling or deleting. Say where you stopped. If a link needs a sign-in or won't open, ask for screenshots or a demo. Never ask for a password or create an account.
+
+Use the running screen or a screenshot with realistic data. Find out who it's for and what they do with it. If nobody can say, report that as the first finding.
 
 ## 2. Check in this order
 

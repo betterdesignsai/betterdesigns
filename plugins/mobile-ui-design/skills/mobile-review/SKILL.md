@@ -9,7 +9,9 @@ Review on a phone-sized screen and in order, the way a new person would meet it.
 
 ## 1. Walk through it
 
-Use the running app, a simulator, mockups or screenshots, whichever exists. Try to do the main job. At each screen write down what you expected, what happened, and any moment you had to stop and think. Don't edit the app during the review.
+Review only. Don't edit anything. On a live site or app, stop before changing real data unless the person provides a test account or sandbox. This includes submitting forms, signing up, paying, sending messages, saving, cancelling or deleting. Say where you stopped. If a link needs a sign-in or won't open, ask for screenshots or a demo. Never ask for a password or create an account.
+
+Trace the main task in the app, a simulator, mockups or screenshots. On each screen, note what you expected, what happened and where you hesitated.
 
 ## 2. Check
 
