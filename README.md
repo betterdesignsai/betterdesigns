@@ -22,6 +22,7 @@ The goal is one place for the best design skills and plugins, from all over the 
 | [Learning App Design](plugins/learning-app-design) | Design or redesign a learning app, quiz, lesson or course page | learning-app-design, lesson-and-quiz-design, course-page-design |
 | [Game UI Design](plugins/game-ui-design) | Design or redesign game menus, HUDs, shops and inventories. Claude can rebuild approved designs in Roblox Studio on your computer. | game-ui-design, game-hud, game-shop-and-inventory, build-in-roblox |
 | [Portfolio Website Design](plugins/portfolio-website-design) | Design or redesign your own portfolio website, case studies or gallery | portfolio-website-design, portfolio-projects |
+| [Storefront Builder](plugins/storefront-builder) | Design or redesign your Shopify store. Claude can build the approved design in your store with Shopify's own connector. | store-design, build-in-shopify |
 
 ## Install in Claude Code
 

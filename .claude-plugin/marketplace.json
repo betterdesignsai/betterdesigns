@@ -84,6 +84,11 @@
       "name": "portfolio-website-design",
       "source": "./plugins/portfolio-website-design",
       "description": "Design or redesign a personal portfolio website that reflects your taste. See your own projects in different layouts before you pick one. Turn your resume into a one-page site, walk a recruiter through a project or let someone browse your photos and ask about a shoot. Optional: the Subframe connector to compare layouts side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "storefront-builder",
+      "source": "./plugins/storefront-builder",
+      "description": "Design or redesign your Shopify store around your products and photos. See your home page and product page on desktop and mobile. Once you approve the design, Claude can build it as a theme you can edit. Building requires Shopify's own connector, which isn't included. The included Subframe connector is optional. Use it to review and edit the design on a canvas."
     }
   ]
 }
