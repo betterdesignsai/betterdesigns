@@ -1,0 +1,29 @@
+{
+  "name": "small-business-website-design",
+  "displayName": "Small Business Website Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a website for your small business or community group. Compare homepage ideas using your photos and words, then pick the one that reflects your taste. Show visitors your services, menu or prices and how to call, message, request a quote or book. See where someone using a phone might get stuck on your current site. Optional: the Subframe connector to compare pages side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-new-plugins/plugins/small-business-website-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "small-business",
+    "local-business",
+    "service-business",
+    "website-design",
+    "website-redesign",
+    "booking-page",
+    "quote-request",
+    "website-review",
+    "taste"
+  ]
+}

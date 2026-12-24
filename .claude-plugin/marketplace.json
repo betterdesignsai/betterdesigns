@@ -16,8 +16,8 @@
       "description": "Design or redesign a SaaS dashboard or web app so it looks professional and reflects your taste, not a generic template. Pick the numbers that matter, then lay out charts, tables, filters and navigation so people see what to do next. For analytics, CRM, orders, inventory and billing, on desktop and mobile. Review the mockups before changing your code. Optional: the Subframe connector to compare dashboard layouts side by side on a design canvas and edit them by hand."
     },
     {
-      "name": "mobile-app-design",
-      "source": "./plugins/mobile-app-design",
+      "name": "mobile-ui-design",
+      "source": "./plugins/mobile-ui-design",
       "description": "Design or redesign mobile app screens for iPhone and Android that look polished and professional and reflect your taste, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin. Optional: the Subframe connector, a free Figma alternative, to view the whole flow on a design canvas and edit it by hand."
     },
     {
@@ -64,6 +64,31 @@
       "name": "ecommerce-design",
       "source": "./plugins/ecommerce-design",
       "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand."
+    },
+    {
+      "name": "small-business-website-design",
+      "source": "./plugins/small-business-website-design",
+      "description": "Design or redesign a website for your small business or community group. Compare homepage ideas using your photos and words, then pick the one that reflects your taste. Show visitors your services, menu or prices and how to call, message, request a quote or book. See where someone using a phone might get stuck on your current site. Optional: the Subframe connector to compare pages side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "learning-app-design",
+      "source": "./plugins/learning-app-design",
+      "description": "Design or redesign a learning app that reflects your taste and shows students what to study next. Lay out the home screen, course list or level map. Walk through a lesson or quiz, including what a student sees after a wrong answer. Give teachers and parents their own views of student progress. Design a course page or catalog to help people choose a class. Optional: the Subframe connector to see the screens side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "game-ui-design",
+      "source": "./plugins/game-ui-design",
+      "description": "Design or redesign game UI that matches your game's art and reflects your taste. Covers menus, HUDs, shops and inventories. On your computer, Claude can rebuild an approved design in Roblox Studio. Web games can use the React and Tailwind code directly. There's no export to Unity, Unreal or Godot, so you rebuild the screens yourself. Optional: the Subframe connector to compare screens on a design canvas and edit them by hand."
+    },
+    {
+      "name": "portfolio-website-design",
+      "source": "./plugins/portfolio-website-design",
+      "description": "Design or redesign a personal portfolio website that reflects your taste. See your own projects in different layouts before you pick one. Turn your resume into a one-page site, walk a recruiter through a project or let someone browse your photos and ask about a shoot. Optional: the Subframe connector to compare layouts side by side on a design canvas and edit them by hand."
+    },
+    {
+      "name": "storefront-builder",
+      "source": "./plugins/storefront-builder",
+      "description": "Design or redesign your Shopify store around your products and photos. See your home page and product page on desktop and mobile. Once you approve the design, Claude can build it as a theme you can edit. Building requires Shopify's own connector, which isn't included. The included Subframe connector is optional. Use it to review and edit the design on a canvas."
     }
   ]
 }

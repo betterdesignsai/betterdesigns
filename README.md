@@ -8,7 +8,7 @@ The goal is one place for the best design skills and plugins, from all over the 
 | --- | --- | --- |
 | [Product Design](plugins/product-design) | Design a new app or feature before you build it | product-design, user-flow, design-decisions, product-review |
 | [SaaS Dashboard Design](plugins/saas-dashboard-design) | Design, redesign or review a SaaS dashboard or web app | saas-dashboard-design, dashboard-metrics, dashboard-redesign, saas-dashboard-review |
-| [Mobile App Design](plugins/mobile-app-design) | Design, redesign or review iPhone and Android app screens | mobile-app-design, mobile-flow, mobile-review |
+| [Mobile UI Design](plugins/mobile-ui-design) | Design, redesign or review iPhone and Android app screens | mobile-app-design, mobile-flow, mobile-review |
 | [Android App Design](plugins/android-app-design) | Design, redesign or review an Android app | android-app-design, android-navigation, android-app-redesign, android-app-review |
 | [UI Design](plugins/ui-design) | Improve the UI of any app or website, or design a new screen | ui-design, ui-polish, ui-review |
 | [Internal Tool Design](plugins/internal-tool-design) | Design, redesign or review admin panels and back-office tools | internal-tool-design, admin-panel, dashboard-layout, internal-tool-review |
@@ -18,6 +18,11 @@ The goal is one place for the best design skills and plugins, from all over the 
 | [Client Website Design](plugins/client-website-design) | Design client websites, from first brief to approved design | client-website-design, client-brief, homepage-directions |
 | [Design Variations](plugins/design-variations) | See several design options and pick one | design-variations, compare-designs, combine-designs |
 | [E-Commerce Design](plugins/ecommerce-design) | Design, redesign or review an online store | ecommerce-design, product-page, cart-checkout, ecommerce-review |
+| [Small Business Website Design](plugins/small-business-website-design) | Design, redesign or review a website for your small business or community group | small-business-website-design, quote-and-booking-page, small-business-website-review |
+| [Learning App Design](plugins/learning-app-design) | Design or redesign a learning app, quiz, lesson or course page | learning-app-design, lesson-and-quiz-design, course-page-design |
+| [Game UI Design](plugins/game-ui-design) | Design or redesign game menus, HUDs, shops and inventories. Claude can rebuild approved designs in Roblox Studio on your computer. | game-ui-design, game-hud, game-shop-and-inventory, build-in-roblox |
+| [Portfolio Website Design](plugins/portfolio-website-design) | Design or redesign your own portfolio website, case studies or gallery | portfolio-website-design, portfolio-projects |
+| [Storefront Builder](plugins/storefront-builder) | Design or redesign your Shopify store. Claude can build the approved design in your store with Shopify's own connector. | store-design, build-in-shopify |
 
 ## Install in Claude Code
 

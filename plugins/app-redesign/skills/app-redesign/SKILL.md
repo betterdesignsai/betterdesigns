@@ -15,6 +15,7 @@ Work out what you can from the conversation, files and links first. Ask only for
 - **List every screen, action and field.** This is the checklist that proves nothing went missing.
 - **Ask what bothers them** about it now, and what must not change: logo, colors, a layout people know. If they aren't sure what's wrong, use the `design-audit` skill.
 - **Note how it's built:** the framework, styling method, shared components and any tests.
+- **Match the language.** If the app isn't in English or reads right to left, design in that language and direction with real text from the start.
 
 Start with the busiest important screen.
 

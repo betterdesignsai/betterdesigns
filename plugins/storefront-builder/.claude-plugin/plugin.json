@@ -1,0 +1,29 @@
+{
+  "name": "storefront-builder",
+  "displayName": "Storefront Builder",
+  "version": "1.0.0",
+  "description": "Design or redesign your Shopify store around your products and photos. See your home page and product page on desktop and mobile. Once you approve the design, Claude can build it as a theme you can edit. Building requires Shopify's own connector, which isn't included. The included Subframe connector is optional. Use it to review and edit the design on a canvas.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-storefront-builder/plugins/storefront-builder",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "shopify",
+    "storefront",
+    "shopify-theme",
+    "store-design",
+    "ecommerce",
+    "online-store",
+    "homepage",
+    "product-page",
+    "product-photos"
+  ]
+}

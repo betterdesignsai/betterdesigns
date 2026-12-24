@@ -9,7 +9,9 @@ Look at it as someone holding a mid-range Android phone, not as someone reading 
 
 ## 1. Set up
 
-Use the running app if you can, at 360 dp wide, then with the largest font size and dark mode on. Screenshots are fine, but say what they can't show. Learn who the app is for and its main job. Make no edits during the review.
+Review only. Don't edit anything. On a live site or app, stop before changing real data unless the person provides a test account or sandbox. This includes submitting forms, signing up, paying, sending messages, saving, cancelling or deleting. Say where you stopped. If a link needs a sign-in or won't open, ask for screenshots or a demo. Never ask for a password or create an account.
+
+Use the running app if you can, at 360 dp wide, then with the largest font size and dark mode on. Screenshots are fine, but say what they can't show. Learn who the app is for and its main job.
 
 ## 2. Go through three passes
 

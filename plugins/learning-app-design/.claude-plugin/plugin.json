@@ -1,0 +1,29 @@
+{
+  "name": "learning-app-design",
+  "displayName": "Learning App Design",
+  "version": "1.0.0",
+  "description": "Design or redesign a learning app that reflects your taste and shows students what to study next. Lay out the home screen, course list or level map. Walk through a lesson or quiz, including what a student sees after a wrong answer. Give teachers and parents their own views of student progress. Design a course page or catalog to help people choose a class. Optional: the Subframe connector to see the screens side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-new-plugins/plugins/learning-app-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "learning-app",
+    "education",
+    "study-app",
+    "lesson",
+    "quiz",
+    "student-progress",
+    "course-page",
+    "course-catalog",
+    "taste"
+  ]
+}
