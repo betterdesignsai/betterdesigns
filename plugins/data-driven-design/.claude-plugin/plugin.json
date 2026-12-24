@@ -1,0 +1,29 @@
+{
+  "name": "data-driven-design",
+  "displayName": "Data-Driven Design",
+  "version": "1.0.0",
+  "description": "Use your product analytics to find where people leave or get stuck, then redesign that part. If you're missing data, Claude can help you choose what to track. Compare a few versions and pick one before Claude builds it. Check the same numbers afterwards to see whether the change helped. Keep watch with regular emails or an alert if the rate drops. Works with PostHog.",
+  "author": {
+    "name": "Better Designs",
+    "url": "https://github.com/betterdesignsai"
+  },
+  "homepage": "https://github.com/betterdesignsai/betterdesigns",
+  "repository": "https://github.com/betterdesignsai/betterdesigns",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/betterdesignsai/betterdesigns/tree/release-data-driven-design/plugins/data-driven-design",
+  "supportUrl": "https://github.com/betterdesignsai/betterdesigns/issues",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "product-analytics",
+    "conversion",
+    "funnel",
+    "drop-off",
+    "redesign",
+    "landing-page",
+    "signup",
+    "onboarding",
+    "ab-testing"
+  ]
+}

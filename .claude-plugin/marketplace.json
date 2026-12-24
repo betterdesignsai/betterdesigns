@@ -89,6 +89,11 @@
       "name": "storefront-builder",
       "source": "./plugins/storefront-builder",
       "description": "Design or redesign your Shopify store around your products and photos. See your home page and product page on desktop and mobile. Once you approve the design, Claude can build it as a theme you can edit. Building requires Shopify's own connector, which isn't included. The included Subframe connector is optional. Use it to review and edit the design on a canvas."
+    },
+    {
+      "name": "data-driven-design",
+      "source": "./plugins/data-driven-design",
+      "description": "Use your product analytics to find where people leave or get stuck, then redesign that part. If you're missing data, Claude can help you choose what to track. Compare a few versions and pick one before Claude builds it. Check the same numbers afterwards to see whether the change helped. Keep watch with regular emails or an alert if the rate drops. Works with PostHog."
     }
   ]
 }
